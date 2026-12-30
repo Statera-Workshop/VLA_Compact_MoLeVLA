@@ -1,0 +1,17 @@
+{
+ "name": "rob4_mole_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4218,
+ "chance": 0.8008,
+ "first10_loss": 0.96272,
+ "last10_loss": 0.198,
+ "gpu_h": 0.088,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:05",
+ "notes": "MoLe-VLA (Zhang et al. 2025): a router chooses which layers run for each input under a budget, self-distillation from the full network; open loop, normalised actions; with the images of other frames 0.9015 (information); 9.8 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
